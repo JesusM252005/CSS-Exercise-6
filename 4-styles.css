@@ -1,0 +1,17 @@
+.hero-header {
+    background-image: url(images/4-uwm-hero.jpg);
+    background-position: center bottom;
+    background-repeat: no-repeat;
+    padding-bottom: 400px;
+}
+
+
+.hero-footer {
+    background-color: rgb(255, 212, 18);
+    padding: 40px;
+}
+
+
+.wrapper {
+    padding: 20px;
+}

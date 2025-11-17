@@ -1,0 +1,15 @@
+html {
+    background-image: url(images/2-square-tile.gif);
+    background-position: center center;
+    background-attachment: fixed;
+}
+
+
+
+.wrapper {
+    background-color: rgba(250, 196, 61, 0.95);
+    border-style: solid;
+    border-width: 5px;
+    border-color: rgb(228, 141, 11);
+    padding: 20px;
+}

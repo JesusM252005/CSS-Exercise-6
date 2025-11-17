@@ -1,0 +1,21 @@
+html {
+    background-image: url(images/1-big-viburnum.jpg);
+    background-attachment: fixed;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+}
+
+
+.viburnum-header {
+    border: 3px, solid, rgb(63, 139, 5);
+    background-color: rgba(240,255,255,0.8);
+    border-style: none;
+    padding: 10px;
+}
+
+
+.viburnum-main {
+    background-color: rgba(240,255,255,80%);
+    padding: 10px;
+}
